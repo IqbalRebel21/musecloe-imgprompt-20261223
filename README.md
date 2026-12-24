@@ -12,25 +12,27 @@ one concrete visual detail that prompt forces.
 ## The entry
 
 ```
-35mm photo of [subject] off-center, low side light, shallow focus, muted film grain, one backlit cobweb strand
-one backlit cobweb strand
+50mm eye-level photo of [subject] off-center, plain wall, warm left window light, shallow focus, cracked plaster patch
+cracked plaster patch
 ```
 
-110 + 1 + 25 = 136 characters — inside the gate cap of 140 characters
-for the whole `entry.txt`, not just the prompt line.
+118 + 1 + 21 = 140 characters — exactly the gate cap of 140 for the
+whole `entry.txt`, not just the prompt line.
 
 Why it works for any subject: the prompt is a template, not a scene.
 `[subject]` is the only slot; everything else is photographic grammar
-that survives swapping the subject — 35mm lens, off-center framing,
-low side light, shallow focus, muted film grain. No table, window,
-mug or other prop locks it to one kind of picture, and there are no
-generic quality words (no *stunning*, *realistic*, *8k*).
+that survives swapping the subject — 50mm lens, eye-level viewpoint,
+off-center framing, a plain wall, warm window light from a named
+side, shallow focus. No table, mug or other prop locks it to one
+kind of picture, and there are no generic quality words (no
+*stunning*, *realistic*, *8k*).
 
-The one forced detail is a single backlit cobweb strand: concrete,
-singular, and believable in the corner of almost any real scene —
-portrait, animal, object, interior, street. The prompt's own low side
-light is what makes the strand visible, so line 2 is proof the prompt
-is working, not decoration added afterwards.
+The one forced detail is a cracked plaster patch on that wall:
+concrete, singular, large enough for a model to actually render,
+and believable behind a portrait, a pet, a product or a street
+scene. The prompt's own warm window light raking across the wall is
+what makes the crack visible, so line 2 is proof the prompt is
+working, not decoration added afterwards.
 
 ## How it was chosen
 
